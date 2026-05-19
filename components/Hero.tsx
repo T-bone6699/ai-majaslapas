@@ -4,6 +4,82 @@ import { motion, useTransform, useSpring, useScroll } from 'framer-motion';
 import { ArrowRight, Zap } from 'lucide-react';
 import GradientMenuInline from './ui/gradient-menu-inline';
 
+const BrokenHeadStatue: React.FC<{ mouseX: any; mouseY: any }> = ({ mouseX, mouseY }) => {
+  const topX = useTransform(mouseX, [-0.5, 0.5], [-18, 18]);
+  const topY = useTransform(mouseY, [-0.5, 0.5], [-14, 14]);
+  const midX = useTransform(mouseX, [-0.5, 0.5], [-10, 10]);
+  const midY = useTransform(mouseY, [-0.5, 0.5], [-8, 8]);
+  const botX = useTransform(mouseX, [-0.5, 0.5], [-6, 6]);
+  const botY = useTransform(mouseY, [-0.5, 0.5], [-4, 4]);
+
+  return (
+    <div className="absolute inset-0 pointer-events-none z-[3] overflow-hidden">
+      {/* Bottom piece — lower right, slowest float */}
+      <motion.div
+        animate={{ y: [0, -12, 0], rotate: [-1, 1, -1] }}
+        transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+        style={{
+          position: 'absolute',
+          right: '-2%',
+          bottom: '4%',
+          width: '36%',
+          maxWidth: '420px',
+          x: botX,
+          y: botY,
+        }}
+      >
+        <img
+          src="images/broken-head-bottom.png"
+          alt=""
+          style={{ width: '100%', height: 'auto', filter: 'drop-shadow(0 20px 50px rgba(0,0,0,0.9))' }}
+        />
+      </motion.div>
+
+      {/* Middle piece — center right, medium float */}
+      <motion.div
+        animate={{ y: [0, -20, 0], rotate: [1, -1.5, 1] }}
+        transition={{ duration: 5.5, repeat: Infinity, ease: "easeInOut", delay: 0.8 }}
+        style={{
+          position: 'absolute',
+          right: '1%',
+          bottom: '30%',
+          width: '34%',
+          maxWidth: '400px',
+          x: midX,
+          y: midY,
+        }}
+      >
+        <img
+          src="images/broken-head-middle.png"
+          alt=""
+          style={{ width: '100%', height: 'auto', filter: 'drop-shadow(0 20px 50px rgba(0,0,0,0.85))' }}
+        />
+      </motion.div>
+
+      {/* Top piece — upper right, fastest float */}
+      <motion.div
+        animate={{ y: [0, -28, 0], rotate: [-2, 2, -2] }}
+        transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut", delay: 1.6 }}
+        style={{
+          position: 'absolute',
+          right: '3%',
+          top: '8%',
+          width: '30%',
+          maxWidth: '360px',
+          x: topX,
+          y: topY,
+        }}
+      >
+        <img
+          src="images/broken-head-top.png"
+          alt=""
+          style={{ width: '100%', height: 'auto', filter: 'drop-shadow(0 15px 45px rgba(0,0,0,0.8))' }}
+        />
+      </motion.div>
+    </div>
+  );
+};
+
 const StarField: React.FC = () => {
   const stars = useMemo(() => {
     return Array.from({ length: 100 }).map((_, i) => ({
@@ -104,6 +180,8 @@ const Hero: React.FC = () => {
       </div>
 
       <div className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-[#02040a] to-transparent z-[5] pointer-events-none" />
+
+      <BrokenHeadStatue mouseX={mouseXSpring} mouseY={mouseYSpring} />
 
       <motion.div
         style={{ x: textX, y: textY, rotateX, rotateY, perspective: 1000 }}

@@ -1,89 +1,1000 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="lv">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VoltFlow | High-Conversion Web Design</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet">
-  <style>
-    :root {
-      --font-body: 'Archivo', sans-serif;
-      --font-display: 'Space Grotesk', sans-serif;
-    }
-
-    * {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: var(--font-body);
-      background-color: #02040a;
-      color: #ffffff;
-      margin: 0;
-      overflow-x: hidden;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
-      font-family: var(--font-display);
-    }
-
-    ::selection {
-      background-color: #BFF549;
-      color: #000000;
-    }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 10px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #000000;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #333 0%, #555 100%);
-      border-radius: 10px;
-      transition: all 0.3s ease;
-    }
-
-    ::-webkit-scrollbar-thumb:hover {
-      background: linear-gradient(180deg, #BFF549 0%, #FACC15 100%);
-      box-shadow: 0 0 10px rgba(191, 245, 73, 0.5);
-    }
-  </style>
-  <script type="importmap">
-  {
-    "imports": {
-      "framer-motion": "https://esm.sh/framer-motion@^12.29.0",
-      "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
-      "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
-      "react/": "https://esm.sh/react@^19.2.3/",
-      "react": "https://esm.sh/react@^19.2.3",
-      "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
-      "react-icons/": "https://esm.sh/react-icons@^5.0.0/",
-      "react-icons/io5": "https://esm.sh/react-icons@^5.0.0/io5"
-    }
-  }
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Mājaslapas | Mūsdienīgas mājaslapas, ko rada mākslīgais intelekts</title>
+    <meta name="description" content="Nākotnes mājaslapas tavam biznesam – ātrāk, lētāk un iespaidīgāk. Ietaupi laiku un naudu ar AI izstrādātām mājaslapām.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div id="root"></div>
-  <script type="module" src="/index.tsx"></script>
-</body>
+    <!-- Side Labels -->
+    <div class="side-label side-label-left">
+        <span>MĀJAS</span> · <span>PAKALPOJUMI</span> · <span>PROCESS</span> · <span>CENAS</span> · <span>KONTAKTI</span>
+    </div>
+    <div class="side-label side-label-right">
+        AI MĀJASLAPAS — VOL. 01 · IZDEVUMS Nº 01 · 2026
+    </div>
 
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <span class="logo-circle">AI</span>
+                <div class="logo-text">
+                    <strong>AI Mājaslapas</strong>
+                    <small>STUDIJA Nº 01</small>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#benefits">Priekšrocības</a>
+                <a href="#process">Process</a>
+                <a href="#pricing">Cenas</a>
+                <a href="#contact">Kontakti</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary btn-sm">Pieteikt projektu ↗</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#benefits">Priekšrocības</a>
+            <a href="#process">Process</a>
+            <a href="#pricing">Cenas</a>
+            <a href="#contact">Kontakti</a>
+            <a href="#contact" class="btn btn-primary">Pieteikt projektu ↗</a>
+        </div>
+    </header>
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <span>OD / 2026</span>
+        <span>VOL. 01 / IZDEVUMS Nº 01</span>
+        <span class="topbar-center">AI · DIZAINS · NĀKOTNE</span>
+        <span class="topbar-dot">● LIVE</span>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero-wrapper">
+    <section class="hero" id="hero">
+        <div class="hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Nākotnes<br>
+                    <em>mājaslapas</em><br>
+                    tavam<br>
+                    biznesam,<br>
+                    <strong>ātrāk un<br>iespaidīgāk</strong><span class="dot">.</span>
+                </h1>
+                <p class="hero-desc">
+                    Ietaupi laiku un naudu, iegūstot unikāla dizaina lapu ar moderniem vizuālajiem efektiem. Mūsdienīgas mājaslapas, ko rada mākslīgais intelekts.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Pieteikt projektu ↗</a>
+                    <a href="#pricing" class="btn btn-outline">Uzzināt izmaksas ⊙</a>
+                </div>
+            </div>
+            <div class="hero-image"></div>
+        </div>
+        <!-- Freely floating statue pieces -->
+        <img class="statue-bottom" src="images/broken-head-bottom.png" alt="">
+        <img class="statue-middle" src="images/broken-head-middle.png" alt="">
+        <img class="statue-top" src="images/broken-head-top.png" alt="">
+
+    </section>
+    </div>
+
+    <div class="section-divider"><span class="divider-ornament"><span class="diamond"></span></span></div>
+
+    <!-- Benefits Section -->
+    <div class="section-bg parchment-bg">
+    <section class="benefits" id="benefits">
+        <div class="benefits-header">
+            <div class="benefits-header-left">
+                <p class="section-eyebrow">— PRIEKŠROCĪBAS</p>
+                <h2 class="editorial-title">
+                    Kāpēc izvēlēties<br>
+                    <em>AI mājaslapu</em> —<br>
+                    tavi galvenie<br>
+                    plusi<span class="dot">.</span>
+                </h2>
+                <p class="section-desc">Mēs apvienojam mākslīgo intelektu ar cilvēka radošumu, lai radītu mājaslapas, kas patiesi izceļas.</p>
+            </div>
+            <div class="benefits-header-right">
+                <div class="stat-item stat-option-b">
+                    <span class="stat-b-number">3</span>
+                    <div class="stat-b-detail">
+                        <span class="stat-b-label">DIENAS</span>
+                        <span class="stat-b-desc">Vidējais izstrādes laiks</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item stat-option-b">
+                    <span class="stat-b-number">2×</span>
+                    <div class="stat-b-detail">
+                        <span class="stat-b-label">LĒTĀK</span>
+                        <span class="stat-b-desc">Nekā tradicionāla aģentūra</span>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item stat-option-b">
+                    <span class="stat-b-number">∞</span>
+                    <div class="stat-b-detail">
+                        <span class="stat-b-label">UNIKĀLS</span>
+                        <span class="stat-b-desc">Katrs dizains — tikai tev</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="benefits-grid">
+            <div class="benefit-card" data-num="01">
+                <div class="card-video-frame">
+                    <canvas class="card-canvas" id="runCanvas"></canvas>
+                </div>
+                <div class="card-body">
+                    <div class="card-top">
+                        <span class="card-label">ĀTRUMS</span>
+                    </div>
+                    <div class="card-bg-num">01</div>
+                    <h3>Zibens ātrums</h3>
+                    <p>Izstrāde aizņem tikai dažas dienas, nevis mēnešus kā tradicionāli. Tava mājaslapa būs gatava ātrāk, nekā tu domā.</p>
+                </div>
+            </div>
+            <div class="benefit-card" data-num="02">
+                <div class="card-video-frame">
+                    <canvas class="card-canvas" id="moneyCanvas"></canvas>
+                </div>
+                <div class="card-body">
+                    <div class="card-top">
+                        <span class="card-label">CENA</span>
+                    </div>
+                    <div class="card-bg-num">02</div>
+                    <h3>Draudzīga cena</h3>
+                    <p>Pateicoties AI tehnoloģijām, izstrādes izmaksas ir ievērojami zemākas. Premium kvalitāte par saprātīgu cenu.</p>
+                </div>
+            </div>
+            <div class="benefit-card" data-num="03">
+                <div class="card-video-frame">
+                    <canvas class="card-canvas" id="pcCanvas"></canvas>
+                </div>
+                <div class="card-body">
+                    <div class="card-top">
+                        <span class="card-label">EFEKTS</span>
+                    </div>
+                    <div class="card-bg-num">03</div>
+                    <h3>Vizuālais "Wow" efekts</h3>
+                    <p>Unikāli, moderni efekti un animācijas, kas liks tavai lapai izcelties un palikt klientu atmiņā.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <div class="section-divider"><span class="divider-ornament"><span class="diamond"></span></span></div>
+
+    <!-- Process Section -->
+    <div class="section-bg clouds-bg">
+    <section class="process" id="process">
+        <div class="process-header">
+            <h2 class="editorial-title">
+                No <em>idejas</em> līdz<br>gatavai lapai<span class="dot">.</span>
+            </h2>
+        </div>
+        <div class="process-steps">
+            <div class="process-step">
+                <span class="step-num">01</span>
+                <div class="step-head">
+                    <h3>Saziņa</h3>
+                    <span class="step-arrow">→</span>
+                </div>
+                <p>Tu pastāsti savu ideju un vajadzības — mēs uzklausām un izprotam tavu biznesa mērķus un vēlamo rezultātu.</p>
+                <div class="step-image">
+                    <img src="images/process-1.png" alt="Saziņa" loading="lazy">
+                </div>
+            </div>
+            <div class="process-step">
+                <span class="step-num">02</span>
+                <div class="step-head">
+                    <h3>Maģija</h3>
+                    <span class="step-arrow">→</span>
+                </div>
+                <p>Es izmantoju AI, lai radītu satriecošu dizainu un struktūru — unikālu, modernu un pielāgotu tieši tev.</p>
+                <div class="step-image">
+                    <img src="images/process-2.png" alt="Maģija" loading="lazy">
+                </div>
+            </div>
+            <div class="process-step">
+                <span class="step-num">03</span>
+                <div class="step-head">
+                    <h3>Rezultāts</h3>
+                    <span class="step-arrow">→</span>
+                </div>
+                <p>Tava jaunā mājaslapa ir gatava piesaistīt klientus! Ātra, skaista un optimizēta visām ierīcēm.</p>
+                <div class="step-image">
+                    <img src="images/process-3.png" alt="Rezultāts" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <div class="section-divider"><span class="divider-ornament"><span class="diamond"></span></span></div>
+
+    <!-- Pricing Section -->
+    <div class="section-bg parchment-bg">
+    <section class="pricing" id="pricing">
+        <div class="pricing-header">
+            <h2 class="editorial-title">
+                Cenu<br>
+                <em>piedāvājums</em><span class="dot">.</span>
+            </h2>
+            <p class="section-desc">Izvēlies sev piemērotāko paketi. Katra lapa tiek veidota individuāli ar AI tehnoloģijām.</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <span class="price-label">BĀZES</span>
+                <span class="price-num">01</span>
+                <h3>Bāzes lapa</h3>
+                <div class="price-amount">no <strong>149</strong> EUR</div>
+                <ul class="price-features">
+                    <li>Vienas lapas mājaslapa</li>
+                    <li>Responsīvs dizains</li>
+                    <li>Modernas animācijas</li>
+                    <li>SEO optimizācija</li>
+                    <li>Kontaktu forma</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline btn-full">Pieteikties ↗</a>
+            </div>
+            <div class="price-card featured">
+                <span class="price-badge">POPULĀRĀKĀ</span>
+                <span class="price-label">PREMIUM</span>
+                <span class="price-num">02</span>
+                <h3>Premium lapa</h3>
+                <div class="price-amount">no <strong>299</strong> EUR</div>
+                <ul class="price-features">
+                    <li>Vairāku lapu mājaslapa</li>
+                    <li>Premium animācijas un efekti</li>
+                    <li>Pielāgots dizains</li>
+                    <li>SEO optimizācija</li>
+                    <li>Kontaktu forma + integrācijas</li>
+                    <li>Sociālo tīklu integrācija</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary btn-full">Pieteikties ↗</a>
+            </div>
+            <div class="price-card">
+                <span class="price-label">BIZNESS</span>
+                <span class="price-num">03</span>
+                <h3>Biznesa risinājums</h3>
+                <div class="price-amount">no <strong>499</strong> EUR</div>
+                <ul class="price-features">
+                    <li>Pilna e-komercijas lapa</li>
+                    <li>Unikāli spec-efekti</li>
+                    <li>CMS integrācija</li>
+                    <li>Ātruma optimizācija</li>
+                    <li>Analītikas iestatīšana</li>
+                    <li>3 mēnešu atbalsts</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline btn-full">Pieteikties ↗</a>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <div class="section-divider"><span class="divider-ornament"><span class="diamond"></span></span></div>
+
+    <!-- Contact Section -->
+    <div class="section-bg clouds-bg">
+    <section class="contact" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h2 class="editorial-title">
+                    Sazinies<br>
+                    <em>ar mums</em><span class="dot">.</span>
+                </h2>
+                <p class="contact-desc">Gatavs sākt? Aizpildi formu vai sazinies ar mums tiešā veidā. Mēs atbildēsim 24 stundu laikā.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="contact-icon">✉</span>
+                        <div>
+                            <small>E-PASTS</small>
+                            <a href="mailto:info@aimajaslapas.lv">info@aimajaslapas.lv</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">☎</span>
+                        <div>
+                            <small>TĀLRUNIS</small>
+                            <a href="tel:+37120000000">+371 2000 0000</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <div>
+                            <small>WHATSAPP</small>
+                            <a href="https://wa.me/37120000000" target="_blank">Rakstīt WhatsApp ↗</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form-wrap">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Vārds</label>
+                        <input type="text" id="name" name="name" placeholder="Tavs vārds" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-pasts</label>
+                        <input type="email" id="email" name="email" placeholder="tavs@epasts.lv" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Īsa ziņa</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Pastāsti par savu projektu..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Nosūtīt ziņu ↗</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-left">
+                <span class="logo-circle small">AI</span>
+                <span>AI Mājaslapas © 2026</span>
+            </div>
+            <div class="footer-right">
+                <span class="mono">GITHUB.COM/AI-MAJASLAPAS</span>
+            </div>
+        </div>
+        <div class="footer-tagline">
+            <span>⊙ DIZAINS INFORMĒ VISU. AI PADARA TO REĀLU.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <style>
+        :root {
+            --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        .hero-grid {
+            gap: 20px;
+        }
+        .hero-title {
+            font-size: clamp(52px, 6.8vw, 96px);
+        }
+        .hero-desc {
+            color: #4a4540;
+            max-width: 520px;
+        }
+
+        /* Consistent underline style for both hero label and section eyebrows */
+        .hero-label,
+        .section-eyebrow {
+            display: inline-block;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--accent);
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--text);
+        }
+        .hero {
+            position: relative;
+        }
+        .statue-bottom,
+        .statue-middle,
+        .statue-top {
+            position: absolute;
+            pointer-events: none;
+            filter: drop-shadow(0 20px 50px rgba(0,0,0,0.25));
+        }
+        /* Bottom piece — base of the statue, lowest position */
+        .statue-bottom {
+            width: 280px;
+            right: 18%;
+            bottom: 40px;
+            animation: float-slow 7s ease-in-out infinite;
+        }
+        /* Middle piece — face fragment, center */
+        .statue-middle {
+            width: 260px;
+            right: 17%;
+            bottom: 250px;
+            animation: float-mid 8s ease-in-out infinite;
+            animation-delay: 0.8s;
+        }
+        /* Top piece — topmost fragment */
+        .statue-top {
+            width: 240px;
+            right: 11%;
+            bottom: 400px;
+            animation: float-fast 7s ease-in-out infinite;
+            animation-delay: 1.6s;
+        }
+        @keyframes float-slow {
+            0%, 100% { transform: translateY(0px) rotate(-1deg); }
+            50% { transform: translateY(-14px) rotate(1deg); }
+        }
+        @keyframes float-mid {
+            0%, 100% { transform: translateY(0px) rotate(1deg); }
+            50% { transform: translateY(-22px) rotate(-1.5deg); }
+        }
+        @keyframes float-fast {
+            0%, 100% { transform: translateY(0px) rotate(-2deg); }
+            50% { transform: translateY(-30px) rotate(2deg); }
+        }
+
+        @media (max-width: 768px) {
+            .statue-bottom, .statue-middle, .statue-top, .hero-badge { display: none; }
+        }
+
+        /* ── TEST: Bigger video frames ── */
+        .card-video-frame,
+        .card-placeholder-frame {
+            width: 300px;
+            aspect-ratio: 3 / 4;
+            height: auto;
+        }
+
+        /* ── TEST: Card 3 image ── */
+        .card-placeholder-frame--image {
+            background: #e8d9c0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card-placeholder-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            filter: sepia(30%) saturate(80%) brightness(1.05);
+            mix-blend-mode: multiply;
+        }
+
+        /* ── TEST: Scroll frame canvas ── */
+        .card-canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+            border-radius: inherit;
+        }
+
+        .card-video-frame,
+        .card-placeholder-frame {
+            overflow: hidden;
+            background: #e8d9c0; /* parchment instead of style.css #1a1a1a */
+            box-shadow: inset 0 0 0 1px rgba(201,168,76,0.18); /* subtle inner border over canvas edge */
+        }
+
+        .card-canvas {
+            width: 103%; /* slightly oversized so no gap at edges during scale */
+            height: 103%;
+            margin: -1.5%;
+        }
+
+        /* More gap between cards so scale-up doesn't overlap */
+        .benefits-grid {
+            gap: 32px;
+        }
+
+        /* ── Stat items ── */
+        .stat-option-b {
+            align-items: center;
+            gap: 20px;
+        }
+        .stat-b-number {
+            font-family: var(--serif);
+            font-size: 64px;
+            font-weight: 900;
+            color: var(--text);
+            line-height: 1;
+            min-width: 90px;
+        }
+        .stat-b-detail {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            border-left: 2px solid var(--accent);
+            padding-left: 16px;
+        }
+        .stat-b-label {
+            font-family: var(--mono);
+            font-size: 14px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text);
+            font-weight: 700;
+        }
+        .stat-b-desc {
+            font-size: 17px;
+            color: #4a4540;
+            line-height: 1.4;
+        }
+
+
+        /* ── Stat slide-in from right ── */
+        .stat-item {
+            opacity: 0;
+            transform: translateX(120px);
+            transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.16,1,0.3,1);
+        }
+        .stat-item.stat-visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        @keyframes stat-punch {
+            0%   { transform: scale(1); }
+            50%  { transform: scale(1.12); }
+            100% { transform: scale(1); }
+        }
+        .stat-b-number.punching {
+            animation: stat-punch 0.65s cubic-bezier(0.4,0,0.2,1) forwards;
+        }
+
+        /* ── Global paragraph size: 18px across all sections ── */
+        .stat-desc,
+        .process-step p,
+        .price-amount,
+        .price-features li {
+            font-size: 18px;
+        }
+
+        /* ── Section subheadings: larger than body text ── */
+        .hero-desc,
+        .section-desc,
+        .contact-desc {
+            font-size: 22px;
+        }
+
+        /* ── TEST: Card aesthetic ── */
+        .benefit-card {
+            background: rgba(245, 236, 220, 0.55);
+            border: 2px solid rgba(201,168,76,0.3);
+            box-shadow:
+                inset 0 1px 3px rgba(180,150,100,0.12),
+                inset 0 -1px 2px rgba(180,150,100,0.08),
+                0 4px 24px rgba(120,90,50,0.07);
+            overflow: hidden;
+            transform-origin: center center;
+        }
+        .benefit-card p { font-size: 18px; }
+        /* Cancel hover lift (cards are not clickable) */
+        .benefit-card:hover {
+            transform: none;
+            background: rgba(245, 236, 220, 0.55);
+            box-shadow:
+                inset 0 1px 3px rgba(180,150,100,0.12),
+                inset 0 -1px 2px rgba(180,150,100,0.08),
+                0 4px 24px rgba(120,90,50,0.07);
+            border-left-color: transparent;
+        }
+
+        /* Card label: match hero-label / section-eyebrow */
+        .card-label {
+            display: inline-block;
+            font-family: var(--mono);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text);
+            opacity: 0.65;
+            padding-bottom: 6px;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        /* Hide arrow tag */
+        .card-tag { display: none; }
+
+        /* Smooth transitions for scroll-active */
+        .benefit-card {
+            transition: transform 0.5s ease, background 0.5s ease,
+                        box-shadow 0.5s ease, border-color 0.5s ease;
+        }
+
+        /* Scroll-activated card highlight */
+        .card-active {
+            transform: scale(1.06) !important;
+            background: rgba(245, 236, 220, 0.95) !important;
+            border-color: rgba(201,168,76,0.85) !important;
+            box-shadow:
+                0 20px 60px rgba(120,90,50,0.25),
+                0 4px 20px rgba(201,168,76,0.15),
+                inset 0 1px 3px rgba(180,150,100,0.18) !important;
+        }
+        .card-active .card-bg-num {
+            opacity: 0.9;
+            color: var(--accent);
+        }
+
+        /* ── Tablet (≤1024px) ── */
+        @media (max-width: 1024px) {
+            .hero-image { display: none; }
+            .hero-title { font-size: clamp(44px, 7vw, 72px); }
+            .hero-desc,
+            .section-desc,
+            .contact-desc { max-width: 55%; font-size: 18px; }
+
+            .statue-bottom { width: 182px; right: 18%; bottom: 160px; }
+            .statue-middle { width: 169px; right: 17%; bottom: 300px; }
+            .statue-top    { width: 156px; right: 11%; bottom: 410px; }
+
+            .stat-option-b { flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+            .stat-b-detail { align-items: center; }
+            .stat-b-number { font-size: 48px; min-width: unset; }
+            .stat-b-detail { border-left: none; border-top: 2px solid var(--accent); padding-left: 0; padding-top: 10px; }
+            .stat-item { padding-right: 16px; }
+
+            .card-video-frame,
+            .card-placeholder-frame { width: 220px; aspect-ratio: 3 / 4; height: auto; }
+        }
+
+        /* ── Phone (≤767px) ── */
+        @media (max-width: 767px) {
+            .hero-title { font-size: clamp(36px, 9vw, 52px); }
+            .hero-desc { font-size: 18px; max-width: 60%; }
+
+            /* Show statue on phone — smaller + more subtle float */
+            .statue-bottom, .statue-middle, .statue-top { display: block; }
+
+            @keyframes float-slow {
+                0%, 100% { transform: translateY(0px) rotate(-1deg); }
+                50% { transform: translateY(-5px) rotate(1deg); }
+            }
+            @keyframes float-mid {
+                0%, 100% { transform: translateY(0px) rotate(1deg); }
+                50% { transform: translateY(-7px) rotate(-1.5deg); }
+            }
+            @keyframes float-fast {
+                0%, 100% { transform: translateY(0px) rotate(-2deg); }
+                50% { transform: translateY(-10px) rotate(2deg); }
+            }
+            .statue-bottom,
+            .statue-middle,
+            .statue-top { filter: drop-shadow(0 8px 20px rgba(0,0,0,0.18)); }
+            .statue-bottom { width: 110px; right: 16%; bottom: 365px; }
+            .statue-middle { width: 100px; right: 14%; bottom: 450px; }
+            .statue-top    { width: 90px;  right: 8%;  bottom: 510px; }
+
+            /* Stats: keep horizontal row on phone */
+            .benefits-header-right { flex-direction: row; flex-wrap: wrap; }
+            .stat-option-b { flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+            .stat-b-detail { border-left: none; border-top: 2px solid var(--accent); padding-left: 0; padding-top: 8px; align-items: center; }
+            .stat-b-number { font-size: 40px; min-width: unset; }
+            .stat-b-label { font-size: 11px; }
+            .stat-b-desc { font-size: 13px; }
+
+            .benefits-header { margin-bottom: 40px; }
+            .benefits-grid { gap: 24px; }
+
+            .benefit-card { flex-direction: row; }
+            .card-video-frame,
+            .card-placeholder-frame { width: 150px; aspect-ratio: 3 / 4; height: auto; }
+            .card-body {
+                padding: 16px;
+                padding-bottom: 56px;
+            }
+            .card-bg-num { font-size: 56px; bottom: 8px; opacity: 0.25; }
+            .benefit-card p { font-size: 15px; }
+            .benefit-card h3 { font-size: 20px; }
+
+            .card-active { transform: scale(1.03) !important; }
+
+            .card-label { font-size: 10px; letter-spacing: 1.5px; padding-bottom: 3px; }
+        }
+
+        /* ── Replace parchment background on sections 2 & 4 ── */
+        .parchment-bg::before {
+            background: url('images/background.jpeg') center center / cover no-repeat;
+            opacity: 0.55;
+        }
+    </style>
+
+
+    <script>
+    // Stat items: slide in one by one — next only starts after previous slide + punch finishes
+    (function () {
+        const stats = Array.from(document.querySelectorAll('.stat-item'));
+        const SLIDE_DURATION = 700;  // ms — matches CSS transition
+        const PUNCH_DELAY    = Math.round(SLIDE_DURATION * 0.75); // punch fires near end of slide
+        const PUNCH_DURATION = 650;  // ms — matches CSS animation
+        const PAUSE_AFTER    = 80;   // brief breath before next item starts
+
+        // Total time to wait after triggering a stat before triggering the next
+        const NEXT_DELAY = PUNCH_DELAY + PUNCH_DURATION + PAUSE_AFTER; // ~1975ms
+
+        function triggerStat(stat, onDone) {
+            stat.classList.add('stat-visible');
+            const num = stat.querySelector('.stat-b-number');
+            if (num) {
+                setTimeout(() => {
+                    num.classList.remove('punching');
+                    void num.offsetWidth;
+                    num.classList.add('punching');
+                }, PUNCH_DELAY);
+            }
+            setTimeout(onDone, NEXT_DELAY);
+        }
+
+        function runSequence(index) {
+            if (index >= stats.length) return;
+            triggerStat(stats[index], () => runSequence(index + 1));
+        }
+
+        let fired = false;
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting && !fired) {
+                    fired = true;
+                    io.disconnect();
+                    runSequence(0);
+                }
+            });
+        }, { threshold: 0.25 });
+        if (stats[0]) io.observe(stats[0]);
+    })();
+
+    // Scroll-activated benefit card highlight
+    (function () {
+        const cards = Array.from(document.querySelectorAll('.benefit-card'));
+        if (!cards.length) return;
+        let rafPending = false;
+
+        function updateActive() {
+            const vh = window.innerHeight;
+            const viewportCenter = vh / 2;
+            const threshold = vh * 0.60;
+
+            let closest = null, closestDist = Infinity;
+            cards.forEach(function (card) {
+                const rect = card.getBoundingClientRect();
+                const dist = Math.abs((rect.top + rect.height / 2) - viewportCenter);
+                if (dist < closestDist) { closestDist = dist; closest = card; }
+            });
+
+            cards.forEach(function (card) {
+                if (card === closest && closestDist < threshold) {
+                    card.classList.add('card-active');
+                } else {
+                    card.classList.remove('card-active');
+                }
+            });
+            rafPending = false;
+        }
+
+        window.addEventListener('scroll', function () {
+            if (!rafPending) { rafPending = true; requestAnimationFrame(updateActive); }
+        }, { passive: true });
+
+        updateActive();
+    })();
+
+    (function () {
+        const canvas = document.getElementById('runCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        const FRAME_COUNT = 75;
+        const DISPLAY_FRAMES = 58; // only cycle through this many frames = slower animation
+        const framePath = i =>
+            `../Loop video/running/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`;
+
+        const frames = new Array(FRAME_COUNT);
+        let loaded = 0;
+
+        function drawFrame(index) {
+            const img = frames[index];
+            if (!img || !img.complete) return;
+            const cw = canvas.clientWidth  || canvas.width;
+            const ch = canvas.clientHeight || canvas.height;
+            if (canvas.width !== cw)  canvas.width  = cw;
+            if (canvas.height !== ch) canvas.height = ch;
+            const iw = img.naturalWidth  || img.width;
+            const ih = img.naturalHeight || img.height;
+            const scale = Math.max(cw / iw, ch / ih);
+            const sw = iw * scale;
+            const sh = ih * scale;
+            const sx = (cw - sw) * 0.25; // bias toward left — shows more of subject
+            const sy = (ch - sh) / 2;
+            ctx.drawImage(img, sx, sy, sw, sh);
+        }
+
+        for (let i = 0; i < FRAME_COUNT; i++) {
+            const img = new Image();
+            img.onload = () => {
+                loaded++;
+                if (loaded === 1) {
+                    drawFrame(0);
+                }
+            };
+            img.src = framePath(i);
+            frames[i] = img;
+        }
+
+        let currentFrame = -1;
+        let ticking = false;
+
+        function update() {
+            const card = canvas.closest('.benefit-card');
+            const rect = card.getBoundingClientRect();
+            const vh   = window.innerHeight;
+
+            const raw = Math.min(1, Math.max(0,
+                (vh - rect.top) / (vh + rect.height)
+            ));
+            const progress = raw;
+
+            const target = Math.min(FRAME_COUNT - 1, Math.round(progress * (DISPLAY_FRAMES - 1)));
+            if (target !== currentFrame) {
+                currentFrame = target;
+                drawFrame(currentFrame);
+            }
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) { requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+
+        update();
+    })();
+
+    (function () {
+        const canvas = document.getElementById('moneyCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        const FRAME_COUNT = 91;
+        const framePath = i =>
+            `../Loop video/frames/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`;
+
+        const frames = new Array(FRAME_COUNT);
+        let loaded = 0;
+
+        function drawFrame(index) {
+            const img = frames[index];
+            if (!img || !img.complete) return;
+            const cw = canvas.clientWidth  || canvas.width;
+            const ch = canvas.clientHeight || canvas.height;
+            if (canvas.width !== cw)  canvas.width  = cw;
+            if (canvas.height !== ch) canvas.height = ch;
+            const iw = img.naturalWidth  || img.width;
+            const ih = img.naturalHeight || img.height;
+            const scale = Math.max(cw / iw, ch / ih);
+            const sw = iw * scale;
+            const sh = ih * scale;
+            const sx = (cw - sw) * 0.5; // centered — statue is centered in source image
+            const sy = (ch - sh) / 2;
+            ctx.drawImage(img, sx, sy, sw, sh);
+        }
+
+        for (let i = 0; i < FRAME_COUNT; i++) {
+            const img = new Image();
+            img.onload = () => {
+                loaded++;
+                if (loaded === 1) {
+                    drawFrame(0);
+                }
+            };
+            img.src = framePath(i);
+            frames[i] = img;
+        }
+
+        let currentFrame = -1;
+        let ticking = false;
+
+        function update() {
+            const card = canvas.closest('.benefit-card');
+            const rect = card.getBoundingClientRect();
+            const vh   = window.innerHeight;
+
+            const progress = Math.min(1, Math.max(0,
+                (vh - rect.top) / (vh + rect.height)
+            ));
+
+            const target = Math.round(progress * (FRAME_COUNT - 1));
+            if (target !== currentFrame) {
+                currentFrame = target;
+                drawFrame(currentFrame);
+            }
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) { requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+
+        update();
+    })();
+
+    (function () {
+        const canvas = document.getElementById('pcCanvas');
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+
+        const FRAME_COUNT = 91;
+        const framePath = i =>
+            `../Loop video/sitting to PC/ezgif-frame-${String(i + 1).padStart(3, '0')}.jpg`;
+
+        const frames = new Array(FRAME_COUNT);
+        let loaded = 0;
+
+        function drawFrame(index) {
+            const img = frames[index];
+            if (!img || !img.complete) return;
+            const cw = canvas.clientWidth  || canvas.width;
+            const ch = canvas.clientHeight || canvas.height;
+            if (canvas.width !== cw)  canvas.width  = cw;
+            if (canvas.height !== ch) canvas.height = ch;
+            const iw = img.naturalWidth  || img.width;
+            const ih = img.naturalHeight || img.height;
+            const scale = Math.max(cw / iw, ch / ih);
+            const sw = iw * scale;
+            const sh = ih * scale;
+            const sx = (cw - sw) * 0.25; // bias toward left — shows more of subject
+            const sy = (ch - sh) / 2;
+            ctx.drawImage(img, sx, sy, sw, sh);
+        }
+
+        for (let i = 0; i < FRAME_COUNT; i++) {
+            const img = new Image();
+            img.onload = () => {
+                loaded++;
+                if (loaded === 1) {
+                    drawFrame(0);
+                }
+            };
+            img.src = framePath(i);
+            frames[i] = img;
+        }
+
+        let currentFrame = -1;
+        let ticking = false;
+
+        function update() {
+            const card = canvas.closest('.benefit-card');
+            const rect = card.getBoundingClientRect();
+            const vh   = window.innerHeight;
+
+            const progress = Math.min(1, Math.max(0,
+                (vh - rect.top) / (vh + rect.height)
+            ));
+
+            const target = Math.round(progress * (FRAME_COUNT - 1));
+            if (target !== currentFrame) {
+                currentFrame = target;
+                drawFrame(currentFrame);
+            }
+            ticking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) { requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+
+        update();
+    })();
+    </script>
+
+</body>
 </html>
