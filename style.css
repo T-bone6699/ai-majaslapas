@@ -365,6 +365,11 @@ a { color: inherit; text-decoration: none; }
     overflow: hidden; position: relative;
 }
 .card-video-frame { background: #1a1a1a; }
+.card-canvas {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    display: block;
+}
 .card-placeholder-frame {
     background: var(--bg-card-hover);
     border-right: 1px solid var(--border);
